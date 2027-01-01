@@ -1,0 +1,3 @@
+## Personal verification workflow
+
+Before stating a conclusion, distinguish measurements and source evidence from inferences and assumptions. Define success before making changes. Use the agent-review skill at ~/.agents/skills/agent-review/SKILL.md for changes, investigations, PR reviews, performance comparisons, data checks and release decisions. Report the result, checks and remaining risk briefly. Respect the requested format. Skip cross-client review for routine work. For genuinely high-risk decisions, follow the skill's independent review procedure only with explicit sharing consent and a minimal shareable brief. Never enable sharing yourself or delegate from a reviewer session. Report unavailable checks.
